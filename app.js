@@ -1,5 +1,5 @@
 // Restoranın WhatsApp numarası (905xxxxxxxxx formatında)
-const RESTORAN_WHATSAPP = "905301756296";
+const RESTORAN_WHATSAPP = "905551234567";
 const DEPO_ANAHTARI = "qr_menu_masa_siparisleri_v1";
 
 const menuVerisi = [
